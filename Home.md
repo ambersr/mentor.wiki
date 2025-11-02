@@ -54,12 +54,12 @@ https://github.com/khiettt/the-client-website/issues/6
 
 ### Waar ging de workshop over?
 
-Deze week hebben de eersteha
+Deze week hebben de eerstejaars een WCAG audit test gemaakt. Deze hebben zij aan mij gepresenteerd. Ik heb feedback gegeven op hun tests door issues in te schieten.
 
 ### Waar heb ik de eerstejaars studenten bijgeholpen?
-- Siewke uitleg gegeven over hoe ze de `<detail>` element kan inzetten ipv gebruik maken van client-side JS
-- Feedback gegeven op het design van Siewke. Hiervoor een issue ingeschoten.
+- Feedback gegeven op het uitvoeren van een toegankelijkheid test
 
 ### Bewijslast
-https://github.com/khiettt/the-client-website/issues/6
-
+- https://github.com/meemo99/all-human-accessible-website/issues/12#issuecomment-3476885991
+- https://github.com/SieuwkeSheta/all-human-accessible-website/issues/26#issuecomment-3467278068
+- https://github.com/khiettt/all-human-accessible-website/issues/2
