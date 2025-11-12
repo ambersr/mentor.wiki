@@ -63,3 +63,13 @@ Deze week hebben de eerstejaars een WCAG audit test gemaakt. Deze hebben zij aan
 - https://github.com/meemo99/all-human-accessible-website/issues/12#issuecomment-3476885991
 - https://github.com/SieuwkeSheta/all-human-accessible-website/issues/26#issuecomment-3467278068
 - https://github.com/khiettt/all-human-accessible-website/issues/2
+
+## Mentor les (week 5)
+
+### Waar ging de workshop over?
+Tijdens de workshop kregen de eerstejaars uitleg hoe en wat custom properties zijn en hoe ze hun stylesheet kunnen opbouwen en inrichten. 
+
+### Waar heb ik de eerstejaars studenten bijgeholpen?
+- Geholpen met het bedenken van de naamgeving van custom properties
+
+### Bewijslast
