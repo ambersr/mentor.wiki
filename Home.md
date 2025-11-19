@@ -74,7 +74,7 @@ Tijdens de workshop kregen de eerstejaars uitleg hoe en wat custom properties zi
 - Oumaima en Roxy geholpen met de opzet van de stylesheet en ze een voorbeeld van mijn stylesheet van vorig jaar gestuurd via Teams.
 
 ### Bewijslast
-<img width="1000" height="690" alt="image" src="https://github.com/user-attachments/assets/26eb0ed4-7449-4ea2-94a4-959e0e081b6a" />
+<img width="350" alt="image" src="https://github.com/user-attachments/assets/26eb0ed4-7449-4ea2-94a4-959e0e081b6a" />
 
 ## Mentor les (week 6)
 
@@ -86,6 +86,6 @@ Tijdens de workshop werden de eerstejaars geïntroduceerd met formulieren. Hier 
 - Ik heb Roxy geholpen met de lineheight in de stylesheet
 
 ### Bewijslast
-<img width="363" height="376" alt="image" src="https://github.com/user-attachments/assets/75f4b4fa-fbc0-4855-a911-74970d613140" />
+<img width="363" alt="image" src="https://github.com/user-attachments/assets/75f4b4fa-fbc0-4855-a911-74970d613140" />
 
 
