@@ -88,4 +88,18 @@ Tijdens de workshop werden de eerstejaars geïntroduceerd met formulieren. Hier 
 ### Bewijslast
 <img width="363" alt="image" src="https://github.com/user-attachments/assets/75f4b4fa-fbc0-4855-a911-74970d613140" />
 
+## Mentor les (week 7)
+
+### Waar ging de workshop over?
+Deze week kregen de eerstejaars een workshop met Wrap-up. Ze moesten opschrijven wat ze willen presenteren aan de opdrachtgever tijdens de sprint review. Deze punten heb ik met ze besproken en daarnaast heb ik ze ook geholpen met codevragen waar ze nog niet uitkwamen.
+
+### Waar heb ik de eerste eerstejaars studenten bij geholpen?
+- Khitam geholpen met een codevraag over het netjes uitlijnen van een article.
+- Khouloud geholpen met @media queries nesten en een auto fill grid.
+
+### Bewijslast
+- [Link naar de code van het nesten van @media queries en de auto fill grid](https://github.com/KhouAm/look-and-feel-corporate-identity/blob/c2cdd5dc8d52013fcad50de169cf9611f7ead754/styles.css#L47-L57)
+
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/dd9275e6-b69c-48cc-8100-0b67f5be7bb7" />
+
 
